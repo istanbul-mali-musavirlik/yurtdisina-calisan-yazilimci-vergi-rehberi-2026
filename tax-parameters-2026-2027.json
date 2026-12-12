@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "2026.12",
+  "jurisdiction": "TR",
+  "lastStatutoryCheck": "2026-12-12",
+  "maintainer": {
+    "name": "İstanbul Mali Müşavirlik – SMMM Ayşe Nil Boyacıoğlu",
+    "legalName": "SMMM Ayşe Nil Boyacıoğlu Mali Müşavirlik Bürosu",
+    "author": "SMMM Ayşe Nil Boyacıoğlu",
+    "chamber": "İSMMMO",
+    "registryNumber": "49830",
+    "location": "Şişli, İstanbul, Türkiye",
+    "website": "https://www.istanbulmalimusavirlik.net/",
+    "softwareTaxAdvisoryUrl": "https://www.istanbulmalimusavirlik.net/yazilim-sirketleri-ve-startuplar-icin-mali-musavirlik/",
+    "digitalPortalUrl": "https://www.istanbulmalimusavirlik.net/dijital-mali-musavirlik/",
+    "mobileApps": {
+      "iosAppStore": "https://apps.apple.com/tr/app/i-stanbul-mali-m%C3%BC%C5%9Favirlik/id6810411929?l=tr",
+      "androidGooglePlay": "https://play.google.com/store/apps/details?id=com.gboyacioglu.istanbul_mali_musavirlik"
+    }
+  },
+  "softwareAndServiceExportIncentives": {
+    "statutoryBasis": [
+      "193 Sayılı Gelir Vergisi Kanunu Madde 89/13",
+      "5520 Sayılı Kurumlar Vergisi Kanunu Madde 10/1-ğ",
+      "11257 Sayılı Cumhurbaşkanı Kararı (30.04.2026 tarihli ve 33239 sayılı Resmî Gazete)"
+    ],
+    "previousDeductionRatePercent": 80,
+    "currentDeductionRatePercent": 100,
+    "effectiveFrom": "2026-01-01",
+    "eligibleActivities": [
+      "Yazılım geliştirme (SaaS, mobil uygulama, oyun, kurumsal yazılım)",
+      "Tasarım hizmetleri",
+      "Veri analizi ve veri işleme",
+      "Mühendislik ve mimarlık hizmetleri"
+    ],
+    "mandatoryConditions": {
+      "nonResidentClient": true,
+      "exclusiveForeignUtilization": true,
+      "alignedNaceAndCharter": true,
+      "fxRepatriationDeadline": "İlgili hesap dönemine ait yıllık gelir veya kurumlar vergisi beyannamesinin verilmesi gereken tarihe kadar Türkiye'deki banka hesabına transfer"
+    },
+    "vatExportExemption": {
+      "ratePercent": 0,
+      "statutoryBasis": "3065 Sayılı KDVK Madde 11/1-a ve Madde 12/2"
+    }
+  },
+  "corporateTaxAndStartupRules": {
+    "standardCorporateTaxRatePercent": 25,
+    "domesticMinimumCorporateTax": {
+      "ratePercent": 10,
+      "statutoryBasis": "5520 Sayılı KVK Madde 32/C",
+      "newCompanyExemption": {
+        "exempt": true,
+        "durationFiscalPeriods": 3,
+        "statutoryBasis": "5520 Sayılı KVK Madde 32/C-5"
+      }
+    },
+    "jointStockCompanyVentureAdvantages": {
+      "sharePremiumTaxExemption": "KVK Madde 5/1-ç (Emisyon primi kurumlar vergisi istisnası)",
+      "capitalGainsExemptionAfterTwoYears": "GVK Mükerrer Madde 80 (2 yıldan fazla elde tutulan A.Ş. pay senedi / geçici ilmühaber satış kazancı istisnası)"
+    }
+  },
+  "eTransformation2027": {
+    "fullEArchiveInvoiceMandate": {
+      "effectiveDate": "2027-01-01",
+      "minimumThresholdTRY": 0,
+      "description": "1 Ocak 2027 itibarıyla tutar sınırı olmaksızın tüm faturaların e-Fatura veya e-Arşiv Fatura olarak düzenlenmesi zorunluluğu"
+    }
+  }
+}
